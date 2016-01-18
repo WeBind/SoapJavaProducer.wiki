@@ -1,3 +1,4 @@
+```
 #!/bin/bash
 BASE="producer-"
 GLASSFISH_INSTALL="/opt/glassfish4"
@@ -10,3 +11,4 @@ done
 rm -rf $DOMAIN_PATH
 
 ${GLASSFISH_ASADMIN} restart-domain
+```
